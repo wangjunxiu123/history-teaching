@@ -1,0 +1,215 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>初中历史学习课堂</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* 顶部标题栏 */
+        header {
+            background-color: #6c7ae0;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 26px;
+        }
+
+        /* 页面容器 */
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        /* 模块样式 */
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .card h2 {
+            color: #6c7ae0;
+            margin-bottom: 15px;
+            font-size: 22px;
+            border-left: 5px solid #6c7ae0;
+            padding-left: 10px;
+        }
+
+        /* 朝代时间轴 */
+        .timeline {
+            display: flex;
+            overflow-x: auto;
+            padding: 10px 0;
+            gap: 15px;
+        }
+
+        .dynasty {
+            min-width: 100px;
+            text-align: center;
+            background: #f0f2ff;
+            padding: 10px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        /* 知识点卡片 */
+        .knowledge {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 15px;
+        }
+
+        .item {
+            padding: 15px;
+            background: #fdfdfd;
+            border: 1px solid #eee;
+            border-radius: 8px;
+        }
+
+        .item h3 {
+            color: #4a57c0;
+            margin-bottom: 8px;
+            font-size: 18px;
+        }
+
+        /* 课堂练习 */
+        .quiz {
+            padding: 15px;
+        }
+
+        .question {
+            margin-bottom: 12px;
+            font-size: 16px;
+        }
+
+        button {
+            background-color: #6c7ae0;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #5a66c2;
+        }
+
+        /* 底部 */
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>📜 初中历史学习课堂</h1>
+</header>
+
+<div class="container">
+
+    <!-- 一、中国历史朝代顺序 -->
+    <div class="card">
+        <h2>⏳ 中国历史朝代顺序</h2>
+        <div class="timeline">
+            <div class="dynasty">夏<br>约前2070</div>
+            <div class="dynasty">商<br>约前1600</div>
+            <div class="dynasty">周<br>前1046</div>
+            <div class="dynasty">秦<br>前221</div>
+            <div class="dynasty">汉<br>前202</div>
+            <div class="dynasty">三国<br>220</div>
+            <div class="dynasty">晋<br>266</div>
+            <div class="dynasty">隋<br>581</div>
+            <div class="dynasty">唐<br>618</div>
+            <div class="dynasty">宋<br>960</div>
+            <div class="dynasty">元<br>1271</div>
+            <div class="dynasty">明<br>1368</div>
+            <div class="dynasty">清<br>1636</div>
+        </div>
+    </div>
+
+    <!-- 二、必背核心知识点 -->
+    <div class="card">
+        <h2>📚 核心知识点速记</h2>
+        <div class="knowledge">
+            <div class="item">
+                <h3>秦始皇巩固统一</h3>
+                <p>统一文字、货币、度量衡，建立中央集权制度，修筑长城。</p>
+            </div>
+            <div class="item">
+                <h3>丝绸之路</h3>
+                <p>张骞出使西域开辟，沟通东西方经济文化交流。</p>
+            </div>
+            <div class="item">
+                <h3>科举制</h3>
+                <p>隋朝创立，唐朝完善，通过考试选拔人才的制度。</p>
+            </div>
+            <div class="item">
+                <h3>安史之乱</h3>
+                <p>唐朝由盛转衰的转折点，影响唐朝政治经济。</p>
+            </div>
+            <div class="item">
+                <h3>郑和下西洋</h3>
+                <p>明朝航海壮举，加强中国与亚非国家友好往来。</p>
+            </div>
+            <div class="item">
+                <h3>鸦片战争</h3>
+                <p>中国近代史开端，开始沦为半殖民地半封建社会。</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 三、课堂小练习 -->
+    <div class="card">
+        <h2>✏️ 课堂小练习</h2>
+        <div class="quiz">
+            <div class="question">1. 中国历史上第一个统一的多民族封建国家是？（ ）</div>
+            <div class="question">2. 唐朝由盛转衰的历史事件是？（ ）</div>
+            <div class="question">3. 中国近代史的开端是哪一场战争？（ ）</div>
+            <button onclick="showAnswers()">显示答案</button>
+            <p id="answer" style="margin-top:15px; font-weight:bold; color:#c7514f; display:none;"></p>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    轻松学历史 · 课堂专用 © 2026
+</footer>
+
+<script>
+    function showAnswers() {
+        document.getElementById("answer").innerText = "1. 秦朝  2. 安史之乱  3. 鸦片战争";
+        document.getElementById("answer").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
